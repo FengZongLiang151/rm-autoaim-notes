@@ -1,0 +1,79 @@
+{
+  "updated": "2026-12-29",
+  "topic": "RoboMaster 步兵/哨兵 视觉自瞄 开源索引",
+  "repos": [
+    {
+      "name": "chenjunnn/rm_vision",
+      "url": "https://github.com/chenjunnn/rm_vision",
+      "commit": "2ead8d019d2c2d3aeaf54173f79b3d3851994c79",
+      "commit_date": "2024-11-08",
+      "stars": 254,
+      "language": "Python/ROS2",
+      "license": "MIT",
+      "size": "284 KB",
+      "role": "Docker 化视觉框架骨架，含 bringup 与参数基线"
+    },
+    {
+      "name": "chenjunnn/rm_auto_aim",
+      "url": "https://github.com/chenjunnn/rm_auto_aim",
+      "commit": "f244d0e296327d73171311ec50bf5f88856077b1",
+      "commit_date": "2023-05-19",
+      "stars": 87,
+      "language": "C++",
+      "license": "MIT",
+      "size": "3.0 MB",
+      "role": "灯条检测 + 数字分类 + IPPE PnP + 9 维 EKF，入门教材",
+      "state_dim": 9,
+      "measurement_dim": 4
+    },
+    {
+      "name": "julyfun/rm.cv.fans",
+      "url": "https://github.com/julyfun/rm.cv.fans",
+      "commit": "6abd1bf359356d1d603766c4b3bcabbb1d6432b2",
+      "commit_date": "2025-07-20",
+      "stars": 302,
+      "language": "C++/CUDA",
+      "license": "未声明",
+      "size": "1.1 MB",
+      "role": "lmtd 陀螺建模 + watergun 火控 + 弹孔自校正 aim_corrector",
+      "state_dim": 9,
+      "measurement_dim": 4
+    },
+    {
+      "name": "WUST-RM/awakening",
+      "url": "https://github.com/WUST-RM/awakening",
+      "commit": "7a0c4ba7587f6b340325940232780ef7795526c5",
+      "commit_date": "2026-07-21",
+      "stars": 122,
+      "language": "C++",
+      "license": "见 LICENSE.txt",
+      "size": "216 MB",
+      "role": "13 维误差状态 EKF + 灯条级观测 + LimitTrajectory 前馈",
+      "state_dim": 13,
+      "note": "体量大，只读 docs/algorithm 与 auto_aim/armor_track、armor_control"
+    },
+    {
+      "name": "Alliance-Algorithm/rmcs_auto_aim_v2",
+      "url": "https://github.com/Alliance-Algorithm/rmcs_auto_aim_v2",
+      "commit": "4f4340956a989b0d3ecd4fbd94b1e72a301293cd",
+      "commit_date": "2026-08-24",
+      "stars": 61,
+      "language": "C++",
+      "license": "MIT",
+      "size": "24 MB",
+      "role": "分层工程范本，100 行弹道解算 + 可打性评估",
+      "homepage": "https://autoaim.creeper5820.com/"
+    },
+    {
+      "name": "Polyacetone/autoaim_sentry_2025",
+      "url": "https://github.com/Polyacetone/autoaim_sentry_2025",
+      "commit": "81670672910e14fead233e6d58a2defa168f61c6",
+      "commit_date": "2026-09-12",
+      "stars": 9,
+      "language": "C++/ROS2",
+      "license": "未声明",
+      "size": "22 MB",
+      "role": "8 包解耦，闭式解 + 积分精修弹道，配录包回放"
+    }
+  ]
+}
